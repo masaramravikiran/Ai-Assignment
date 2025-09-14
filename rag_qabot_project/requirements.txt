@@ -1,0 +1,11 @@
+tqdm
+faiss-cpu
+python-dotenv
+openai
+langchain
+sentence-transformers
+PyPDF2
+numpy
+scipy
+click
+streamlit
